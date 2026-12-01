@@ -11,11 +11,11 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://carloscanofernandez.com"),
-  title: "Carlos Cano Fernández | SEO & GEO Lead",
-  description: "Senior specialist in Technical SEO, GEO (Generative Engine Optimization) and data-driven growth strategies.",
+  title: "Carlos Cano Fernández | SEO, GEO & Growth Lead",
+  description: "SEO, GEO & growth lead with 15 years in technical SEO, data and attribution. AI-search citations +158%, 16x conversion lift, tools built with AI.",
   openGraph: {
-    title: "Carlos Cano Fernández | SEO & GEO Lead",
-    description: "Senior specialist in Technical SEO, GEO (Generative Engine Optimization) and data-driven growth strategies.",
+    title: "Carlos Cano Fernández | SEO, GEO & Growth Lead",
+    description: "SEO, GEO & growth lead with 15 years in technical SEO, data and attribution. AI-search citations +158%, 16x conversion lift, tools built with AI.",
     url: "https://carloscanofernandez.com",
     siteName: "Carlos Cano Fernández CV",
     locale: "es_ES",
@@ -25,14 +25,14 @@ export const metadata: Metadata = {
         url: "/opengraph-image.png?v=2",
         width: 1200,
         height: 630,
-        alt: "Carlos Cano Fernández | SEO & GEO Lead",
+        alt: "Carlos Cano Fernández | SEO, GEO & Growth Lead",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Carlos Cano Fernández | SEO & GEO Lead",
-    description: "Senior specialist in Technical SEO, GEO (Generative Engine Optimization) and data-driven growth strategies.",
+    title: "Carlos Cano Fernández | SEO, GEO & Growth Lead",
+    description: "SEO, GEO & growth lead with 15 years in technical SEO, data and attribution. AI-search citations +158%, 16x conversion lift, tools built with AI.",
     images: ["/twitter-image.png?v=2"],
   },
   icons: {

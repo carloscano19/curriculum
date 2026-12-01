@@ -6,12 +6,12 @@ export const cvData = {
             es: "Elevando proyectos digitales"
         },
         subtitle: {
-            en: "SEO/GEO Lead • Tracking Engineer (GTM s2s) • Digital Product Owner\nAI App Builder & Automation Specialist (Python • Claude Code • Antigravity)",
-            es: "SEO/GEO Lead • Ingenería de Tracking (GTM s2s) • Digital Product Owner\nEspecialista en Automatización y Desarrollo de Apps con IA (Python • Claude Code • Antigravity)"
+            en: "SEO, GEO & Growth Lead\nTechnical SEO · GEO / AI search · Data & Attribution · AI tool builder\n15 years · Real Madrid, Iberdrola, Socios.com · Led teams of up to 20",
+            es: "SEO, GEO & Growth Lead\nSEO Técnico · GEO / Búsqueda IA · Datos y Atribución · Creador de herramientas IA\n15 años · Real Madrid, Iberdrola, Socios.com · Liderazgo de equipos de hasta 20 personas"
         },
         imageUrl: "/Foto mia landing.png",
-        experienceYears: "14+",
-        cvPdfUrl: "/CV-Carlos-Cano-Fernandez.pdf"
+        experienceYears: "15+",
+        cvPdfUrl: "/CV-Carlos-Cano-Fernandez.pdf?v=2"
     },
     about: {
         description: {
