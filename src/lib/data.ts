@@ -6,8 +6,8 @@ export const cvData = {
             es: "Elevando proyectos digitales"
         },
         subtitle: {
-            en: "SEO, GEO & Growth Lead\nTechnical SEO · GEO / AI search · Data & Attribution · AI tool builder\n15 years · Real Madrid, Iberdrola, Socios.com · Led teams of up to 20",
-            es: "SEO, GEO & Growth Lead\nSEO Técnico · GEO / Búsqueda IA · Datos y Atribución · Creador de herramientas IA\n15 años · Real Madrid, Iberdrola, Socios.com · Liderazgo de equipos de hasta 20 personas"
+            en: "SEO, GEO & Growth Lead\nTechnical & Data SEO · GEO / AI search · Analytics & Attribution · AI tool builder\n15 years · Brands like Real Madrid, Iberdrola, William Hill & Socios.com · Teams of up to 20",
+            es: "SEO, GEO & Growth Lead\nSEO técnico y de datos · GEO / Búsqueda IA · Analítica y atribución · Creador de herramientas IA\n15 años · Marcas como Real Madrid, Iberdrola, William Hill y Socios.com · Equipos de hasta 20 personas"
         },
         imageUrl: "/Foto mia landing.png",
         experienceYears: "15+",
