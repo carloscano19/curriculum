@@ -11,7 +11,7 @@ export const cvData = {
         },
         imageUrl: "/Foto mia landing.png",
         experienceYears: "15+",
-        cvPdfUrl: "/CV-Carlos-Cano-Fernandez.pdf?v=3"
+        cvPdfUrl: "/CV-Carlos-Cano-Fernandez.pdf?v=4"
     },
     about: {
         description: {
